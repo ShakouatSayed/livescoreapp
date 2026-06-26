@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "84179977189",
+    "project_id": "livescoreapp-7cebc",
+    "storage_bucket": "livescoreapp-7cebc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:84179977189:android:977deae6f75c83e073a50c",
+        "android_client_info": {
+          "package_name": "com.example.livescoreapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAIyHvUi2yppOS1k-60djkDWl7YQyg7DZw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
